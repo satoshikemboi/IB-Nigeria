@@ -146,9 +146,9 @@ export default function FBSHero({ broker = defaultBroker }) {
           {/* Info Section */}
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-3 flex-wrap mb-2">
-              <h1 className="font-playfair text-2xl font-semibold text-zinc-50">
+              <h1 className="font-playfair text-xl font-semibold text-zinc-50">
                 {broker.name} Nigeria Review (2026): Minimum Deposit &amp; Trading Conditions
-                <span className="block text-base sm:text-lg font-normal text-zinc-400 mt-1">
+                <span className="block text-sm sm:text-lg font-normal text-zinc-400 mt-1">
                   Start from $1 (Cent) or $5 (Micro) · Instant NGN Bank Transfers · 1:3000 Leverage
                 </span>
               </h1>
@@ -180,9 +180,9 @@ export default function FBSHero({ broker = defaultBroker }) {
               href={broker.affiliateLink}
               target="_blank"
               rel="noopener noreferrer sponsored"
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-green-600 hover:bg-green-500 text-gray-100 text-base sm:text-lg font-semibold rounded-lg no-underline hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(22,163,74,0.4)] transition-all duration-200"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-green-700 hover:bg-green-600 text-white text-base sm:text-lg font-bold rounded-lg no-underline hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(22,163,74,0.4)] transition-all duration-200"
             >
-              Create {broker.name} Nigeria Account
+              Create FBS Account
               <span className="text-sm font-bold" aria-hidden="true">→</span>
             </a>
           </div>
@@ -190,7 +190,7 @@ export default function FBSHero({ broker = defaultBroker }) {
 
         {/* SEO Intro Paragraph (Unified $1/$5/$100 deposit figures + Nigerian localization) */}
         <p className="mt-6 max-w-3xl text-sm leading-relaxed text-zinc-300">
-          <strong>FBS Nigeria</strong> (operated globally by FBS Markets Inc.) is a popular international Forex and CFD broker built for beginner and high-leverage traders. The <strong>FBS minimum deposit in Nigeria starts at just $1 (~₦1,600)</strong> on the Cent and Crypto accounts, <strong>$5 (~₦8,000)</strong> on the Micro account, and <strong>$100</strong> on the Standard account—with instant local NGN funding via Nigerian bank transfers, Opay, and PalmPay. Authorized by CySEC, ASIC, FSCA, and the Financial Services Commission (FSC) in Belize, FBS offers up to <strong>1:3000 leverage</strong>, spreads from 0.0 pips, and full MetaTrader 4 (MT4), MetaTrader 5 (MT5), and swap-free Islamic account support.
+          <strong>FBS Nigeria</strong> (operated globally by FBS Markets Inc.) is a popular international Forex and CFD broker built for beginner and high-leverage traders. The <strong>FBS minimum deposit in Nigeria starts at just $1 (~₦1,600)</strong> on the Cent and Crypto accounts, <strong>$5 (~₦8,000)</strong> on the Micro account, and <strong>$10</strong> on the Standard account, with instant local NGN funding via Nigerian bank transfers, Opay, and PalmPay. Authorized by CySEC, ASIC, FSCA, and the Financial Services Commission (FSC) in Belize, FBS offers up to <strong>1:3000 leverage</strong>, spreads from 0.0 pips, and full MetaTrader 4 (MT4), MetaTrader 5 (MT5), and swap-free Islamic account support.
         </p>
       </div>
     </header>

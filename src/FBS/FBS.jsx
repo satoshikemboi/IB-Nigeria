@@ -17,7 +17,7 @@ const minDepositBreakdown = [
   { account: "Cent Account",        usd: "$1",     ngnApprox: "~₦1,600",   notes: "Best for beginners testing live markets in cents" },
   { account: "Crypto Account",      usd: "$1",     ngnApprox: "~₦1,600",   notes: "Entry-level crypto CFD trading" },
   { account: "Micro Account",       usd: "$5",     ngnApprox: "~₦8,000",   notes: "Popular entry tier with up to 1:3000 leverage" },
-  { account: "Standard Account",    usd: "$100",   ngnApprox: "~₦160,000", notes: "Floating spreads from 0.5 pips, zero commission" },
+  { account: "Standard Account",    usd: "$10",   ngnApprox: "~₦16,000", notes: "Floating spreads from 0.5 pips, zero commission" },
   { account: "Zero Spread Account", usd: "$500",   ngnApprox: "~₦800,000", notes: "0.0 pip fixed spread + $20/lot commission" },
   { account: "ECN Account",         usd: "$1,000", ngnApprox: "~₦1.6M",    notes: "Direct market execution with $6/lot commission" },
 ];
@@ -48,7 +48,6 @@ const fees = [
   { label: "Commission",      value: "None",      note: "Standard, Micro, Cent", warn: false },
   { label: "Deposit Fee",     value: "Free",      note: "All NGN & crypto methods", warn: false },
   { label: "Withdrawal Fee",  value: "Free",      note: "Broker fee (provider fees may apply)", warn: false },
-  { label: "Inactivity Fee",  value: "$1/month",  note: "After 90 days idle", warn: true  },
 ];
 
 const accounts = [
@@ -70,7 +69,7 @@ const accounts = [
   },
   {
     name: "Standard",
-    minDeposit: "$100",
+    minDeposit: "$10",
     spread: "From 0.5 pips",
     commission: "None",
     leverage: "Up to 1:3000",
@@ -129,7 +128,7 @@ const faqs = [
   {
     question: "What is the FBS Standard account minimum deposit?",
     answer:
-      "The FBS Standard account requires a minimum deposit of $100 (around ₦160,000 depending on the current exchange rate). It offers commission-free trading with floating spreads starting from 0.5 pips and leverage up to 1:3000.",
+      "The FBS Standard account requires a minimum deposit of $10 (around ₦16,000 depending on the current exchange rate). It offers commission-free trading with floating spreads starting from 0.5 pips and leverage up to 1:3000.",
   },
   {
     question: "Does FBS accept Nigerian Naira (NGN) deposits and withdrawals?",
@@ -218,7 +217,7 @@ export default function FBS() {
             FBS Minimum Deposit in Nigeria (2026)
           </SectionTitle>
           <p className="text-sm text-zinc-400 leading-relaxed mb-5">
-            The <strong className="text-zinc-200">FBS minimum deposit in Nigeria</strong> depends on the trading account you choose, starting from <strong className="text-green-400">$1 (~₦1,600)</strong> on Cent and Crypto accounts, <strong className="text-green-400">$5 (~₦8,000)</strong> on Micro, and <strong className="text-green-400">$100</strong> on the Standard account.
+            The <strong className="text-zinc-200">FBS minimum deposit in Nigeria</strong> depends on the trading account you choose, starting from <strong className="text-green-400">$1 (~₦1,600)</strong> on Cent and Crypto accounts, <strong className="text-green-400">$5 (~₦8,000)</strong> on Micro, and <strong className="text-green-400">$10</strong> on the Standard account.
           </p>
           <div className="rounded-xl border border-white/6 overflow-x-auto">
             <table className="w-full text-sm">
@@ -447,14 +446,17 @@ export default function FBS() {
           <p className="text-zinc-400 text-sm max-w-md">
             Ready to trade with FBS Nigeria? Open an account from $1 (Cent) or $5 (Micro) with instant NGN bank or Opay deposits.
           </p>
-          <a
-            href={broker.affiliateLink}
-            target="_blank"
-            rel="noopener noreferrer sponsored"
-            className="inline-flex items-center gap-2 px-8 py-3.5 bg-linear-to-br from-green-600 to-green-700 text-white text-sm font-semibold rounded-lg no-underline hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(22,163,74,0.4)] transition-all duration-200"
-          >
-            Open FBS Account
-          </a>
+{/* ── Sticky CTA ── */}
+<div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#0d1117]/95 backdrop-blur px-[5vw] pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+  <a
+    href={broker.affiliateLink}
+    target="_blank"
+    rel="noopener noreferrer sponsored"
+    className="mx-auto flex w-full max-w-md items-center justify-center px-6 py-3 bg-linear-to-br from-green-600 to-green-700 text-white text-sm font-semibold rounded-lg no-underline hover:shadow-[0_8px_24px_rgba(22,163,74,0.4)] active:scale-[0.98] transition-all duration-200"
+  >
+    Open FBS Account
+  </a>
+</div>
           <Link
             to="/brokers"
             className="text-xs text-green-400 hover:text-green-300 underline mt-1"

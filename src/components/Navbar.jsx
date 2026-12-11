@@ -20,17 +20,17 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between gap-4">
 
-        {/* ── Logo (SEO: Title Attribute) ── */}
-        <Link to="/" 
-          title="fxbrokers.ng | Nigeria's #1 Forex Review Authority"
-          className="flex items-center gap-2 no-underline group">
-            <img src="/logo.png" alt="fxbrokers.ng Logo" className="w-10 h-10 object-contain rounded-full bg-white/5 border border-white/10" />
-          <span className="font-serif text-[1.18rem] font-semibold tracking-tight text-zinc-50 group-hover:text-green-400 transition-colors">
-            fx<span className="text-green-400">brokers</span>
-            <span className="text-zinc-500">.com</span>
-            <span className="text-zinc-500">.ng</span>
-          </span>
-        </Link>
+{/* ── Logo (SEO: Title Attribute) ── */}
+<Link
+  to="/"
+  title="fxbrokers.com.ng | Nigeria's #1 Forex Review Authority"
+  aria-label="fxbrokers.com.ng home"
+  className="inline-flex items-center gap-2.5 no-underline"
+>
+  <span className="font-dm text-[1.35rem] font-bold leading-none tracking-tight text-white">
+    fxbrokers<span className="text-[0.9em] font-semibold text-green-400">.com.ng</span>
+  </span>
+</Link>
 
         {/* ── Desktop links (SEO: Nav List structure) ── */}
         <ul className="hidden md:flex items-center gap-6 list-none m-0 p-0">
