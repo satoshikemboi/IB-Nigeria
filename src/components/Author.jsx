@@ -56,7 +56,6 @@ export default function AuthorByline({
       <span>
         Updated <span className="text-zinc-300">{updatedDate}</span>
         <span className="text-zinc-700"> · </span>
-        Published <span className="text-zinc-400">{publishedDate}</span>
       </span>
     </div>
   );

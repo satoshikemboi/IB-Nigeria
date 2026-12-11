@@ -29,6 +29,8 @@ import XM from "./components/XM";
 import FBS from "./FBS/FBS";
 import FxPro from "./components/FxPro";
 
+import ExnessvsJM from "./compare/ExnesvsJM";
+
 /**
  * SEO Wrapper Component
  * This must be inside the <Router> to access useLocation()
@@ -78,6 +80,9 @@ export default function App() {
               <Route path="/brokers/xm" element={<XM />} />
               <Route path="/brokers/fbs" element={<FBS />} />
               <Route path="/brokers/fxpro" element={<FxPro />} />
+
+              {/* Compare Pages */}
+              <Route path="/compare/exness-vs-justmarkets" element={<ExnessvsJM />} />
 
               {/* 404 / Catch-all Redirect to Home */}
               <Route path="*" element={<Home />} />

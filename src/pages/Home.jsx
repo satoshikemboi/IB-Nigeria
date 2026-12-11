@@ -62,12 +62,12 @@ html, body {
 
 /* ── Data ─────────────────────────────────────────────────────────────────── */
 const brokers = [
-  { rank: 1, name: "Exness",      logo: "/exness.png",      score: "9.8", spread: "0.0 pips", reg: "ASIC · CySEC", badge: "Best Overall", link: "https://www.exnesspromo.com/en/less-slippage/?partner_id=1sh0vxrgqd"       ,action:"Visit Site" },
-  { rank: 2, name: "JustMarkets", logo: "/justmarkets.png", score: "9.6", spread: "0.1 pips", reg: "FCA · ASIC",   badge: null,           link: "https://one.justmarkets.link/a/17thm0lpq8/landing/global-trusted-broker"   ,action:"Visit Site"},
-  { rank: 3, name: "HFM",         logo: "/hfm.png",         score: "9.3", spread: "0.6 pips", reg: "CySEC · IFSC", badge: null,           link: "https://register.hfm.com/ke/en/new-live-account/?refid=30515020"           ,action:"Visit Site"},
-  { rank: 4, name: "FBS",         logo: "/fbs.png",         score: "9.1", spread: "0.8 pips", reg: "FCA · FINMA",  badge: null,           link: "https://fbs.partners?ibl=876040&ibp=35444511"                              ,action:"Visit Site"},
-  { rank: 5, name: "XM Group",    logo: "/xm.png",          score: "8.9", spread: "1.2 pips", reg: "NFA · FCA",    badge: null,           link: "https://affs.click/MbQNk"                                                  ,action:"Visit Site"},
-  { rank: 6, name: "FxPro",       logo: "/fxpro.png",       score: "8.7", spread: "1.3 pips", reg: "FCA · CySEC",  badge: null,           link: "https://direct-fxpro.com/en/partner/2xPncqjwh"                             ,action:"Visit Site"},
+  { rank: 1, name: "Exness",      logo: "/exness.png",      score: "9.8", spread: "0.0 pips", reg: "ASIC · CySEC", badge: "Best Overall", link: "https://www.exnesspromo.com/en/less-slippage/?partner_id=1sh0vxrgqd"       ,action:"Sign Up" },
+  { rank: 2, name: "JustMarkets", logo: "/justmarkets.png", score: "9.6", spread: "0.1 pips", reg: "FCA · ASIC",   badge: null,           link: "https://one.justmarkets.link/a/17thm0lpq8/landing/global-trusted-broker"   ,action:"Join Now"},
+  { rank: 3, name: "HFM",         logo: "/hfm.png",         score: "9.3", spread: "0.6 pips", reg: "CySEC · IFSC", badge: null,           link: "https://register.hfm.com/ke/en/new-live-account/?refid=30515020"           ,action:"Register"},
+  { rank: 4, name: "FBS",         logo: "/fbs.png",         score: "9.1", spread: "0.8 pips", reg: "FCA · FINMA",  badge: null,           link: "https://fbs.partners?ibl=876040&ibp=35444511"                              ,action:"Join Now"},
+  { rank: 5, name: "XM Group",    logo: "/xm.png",          score: "8.9", spread: "1.2 pips", reg: "NFA · FCA",    badge: null,           link: "https://affs.click/MbQNk"                                                  ,action:"Sign Up"},
+  { rank: 6, name: "FxPro",       logo: "/fxpro.png",       score: "8.7", spread: "1.3 pips", reg: "FCA · CySEC",  badge: null,           link: "https://direct-fxpro.com/en/partner/2xPncqjwh"                             ,action:"Register"},
 ];
 
 const tickers = [
@@ -153,9 +153,6 @@ export default function Home() {
 
   return (
     <div className="font-dm bg-[#080c0e] text-zinc-300 min-h-screen w-full overflow-x-hidden">
-
-      {/* ── Live ticker ── */}
-       <Ticker /> 
 
       {/* ── HERO ── */}
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">

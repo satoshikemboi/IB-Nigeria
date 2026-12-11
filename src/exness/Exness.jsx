@@ -273,7 +273,7 @@ export default function Exness() {
         <section>
         <section className="mt-8 mb-6 flex flex-col gap-3">
       <h2 className="font-playfair text-xl font-semibold text-zinc-50">
-        Is Exness Safe &amp; Regulated? Multi-Jurisdictional Security
+        Is Exness Safe &amp; Regulated?
       </h2>
       <div className="w-8 h-0.5 bg-green-500 rounded-full mb-1" />
       <p className="text-sm leading-relaxed text-zinc-400">

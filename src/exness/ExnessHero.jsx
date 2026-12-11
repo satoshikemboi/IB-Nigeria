@@ -93,7 +93,7 @@ export default function ExnessHero({ broker = defaultBroker }) {
                   NGN Deposits, Spreads &amp; Unlimited Leverage
                 </span>
               </h1>
-              <span className="text-[0.62rem] font-bold px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-600 to-amber-400 text-black tracking-wide">
+              <span className="text-[0.62rem] font-bold px-2.5 py-0.5 rounded-full bg-linear-to-r from-amber-600 to-amber-400 text-black tracking-wide">
                 Best Overall
               </span>
             </div>
